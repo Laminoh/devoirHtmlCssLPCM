@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Partie en cours</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="game">
+
+    <div class="game-container">
+
+        <h1 id="greeting">Bonjour 👋</h1>
+
+        <button id="startBtn" class="start-btn">Démarrer la partie</button>
+
+        <div id="gameArea" style="display:none;">
+
+            <h2>Choisissez :</h2>
+
+            <div class="choices">
+                <button class="choice" data-choice="pierre">🪨<br>Pierre</button>
+                <button class="choice" data-choice="feuille">📄<br>Feuille</button>
+                <button class="choice" data-choice="ciseaux">✂️<br>Ciseaux</button>
+            </div>
+
+            <div id="loading" class="loading">L'ordinateur réfléchit...
+                <div id="vsAnimation" class="vs-hidden">
+    <span class="player-side">🔥 Vous</span>
+    <span class="vs-text">VS</span>
+    <span class="computer-side">Ordinateur 🤖</span>
+</div>
+            </div>
+
+            <div id="result" class="result"></div>
+
+            <div id="scoreboard" class="scoreboard">
+                <p>Score <span id="playerNameScore"></span> : <span id="playerScore">0</span></p>
+                <p>Ordinateur : <span id="computerScore">0</span></p>
+                <p>Manche : <span id="currentRound">0</span>/<span id="totalRounds">0</span></p>
+            </div>
+
+            <button id="restartBtn" class="restart-btn" style="display:none;" onclick="window.location.href='index.html'">
+                ↩️ Revenir à l'accueil
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
